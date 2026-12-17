@@ -91,6 +91,12 @@ elif command -v bat &>/dev/null; then
   export MANPAGER='bat -plman'
 fi
 
+if command -v nvim &>/dev/null; then
+  export EDITOR='nvim'
+elif command -v vi &>/dev/null; then
+  export EDITOR='vi'
+fi
+
 export LEDGER_FILE="$HOME/finance/hledger/2026.journal"
 
 # MOTD
